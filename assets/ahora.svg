@@ -1,32 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" role="img">
 <defs>
-  <radialGradient id="g1now" cx="12%" cy="0%" r="55%"><stop offset="0" stop-color="#3b82f6" stop-opacity=".55"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
-  <radialGradient id="g2now" cx="78%" cy="0%" r="45%"><stop offset="0" stop-color="#22c55e" stop-opacity=".35"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
-  <radialGradient id="g3now" cx="60%" cy="100%" r="45%"><stop offset="0" stop-color="#a855f7" stop-opacity=".45"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
-  <radialGradient id="g4now" cx="100%" cy="80%" r="40%"><stop offset="0" stop-color="#14b8a6" stop-opacity=".45"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  <pattern id="gridnow" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0 H0 V32" fill="none" stroke="#121A2B" stroke-width="1"/></pattern>
+  <clipPath id="clipnow"><rect width="920" height="250" rx="14"/></clipPath>
 </defs>
-<rect width="920" height="260" rx="18" fill="#0b1020"/>
-<rect width="920" height="260" rx="18" fill="url(#g1now)"/>
-<rect width="920" height="260" rx="18" fill="url(#g2now)"/>
-<rect width="920" height="260" rx="18" fill="url(#g3now)"/>
-<rect width="920" height="260" rx="18" fill="url(#g4now)"/>
-<rect x="12" y="12" width="896" height="236" rx="14" fill="#000" stroke="#4f9cf9" stroke-opacity=".45"/>
-<text x="36" y="52" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#f8fafc" text-anchor="start" >Ahora mismo</text>
-<text x="36" y="76" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="start" >Oct 2026 – Mar 2027 · entender a fondo lo que construyo</text>
-<text x="884" y="52" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" font-weight="600" fill="#4f9cf9" text-anchor="end" >&gt; cat now.md</text>
-<rect x="36" y="98" width="270" height="124" rx="12" fill="#05080f" stroke="#22d3ee" stroke-opacity=".45"/>
-<text x="54" y="126" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#22d3ee" text-anchor="start" >// construyendo</text>
-<text x="54" y="154" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >› SIA-U: módulo académico</text>
-<text x="54" y="176" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >› ANAMNESIS XR: prueba de concepto</text>
-<text x="54" y="198" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >(ciclo de voz con IA local)</text>
-<rect x="326" y="98" width="270" height="124" rx="12" fill="#05080f" stroke="#a78bfa" stroke-opacity=".45"/>
-<text x="344" y="126" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="start" >// estudiando</text>
-<text x="344" y="154" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >› Event loop, closures y promesas</text>
-<text x="344" y="176" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >› HTTP y auth sin framework</text>
-<text x="344" y="198" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >› SQL a mano: índices y EXPLAIN</text>
-<rect x="616" y="98" width="270" height="124" rx="12" fill="#05080f" stroke="#4ade80" stroke-opacity=".45"/>
-<text x="634" y="126" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#4ade80" text-anchor="start" >// siguiente</text>
-<text x="634" y="154" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >› Testing + CI en FERRED</text>
-<text x="634" y="176" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >› Sync offline e idempotencia</text>
-<text x="634" y="198" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start" >› Auditoría OWASP</text>
+<g clip-path="url(#clipnow)">
+<rect width="920" height="250" fill="#0B1120"/>
+<rect width="920" height="250" fill="url(#gridnow)"/>
+</g>
+<rect x=".5" y=".5" width="919" height="249" rx="14" fill="none" stroke="#14B8A6" stroke-opacity=".35"/>
+<text x="32" y="48" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#F1F5F9" text-anchor="start" xml:space="preserve" >Ahora mismo</text>
+<text x="32" y="72" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="start" xml:space="preserve" >Dic 2026 – Abr 2027 · plan de estudio semanal, sin atajos</text>
+<text x="888" y="48" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="400" fill="#14B8A6" text-anchor="end" xml:space="preserve" >&gt; cat now.md</text>
+<rect x="32" y="94" width="272" height="124" rx="12" fill="#0F1729" stroke="#34D399" stroke-opacity=".4"/>
+<text x="50" y="122" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#34D399" text-anchor="start" xml:space="preserve" >// aprendiendo</text>
+<text x="50" y="150" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >› Linux Unhatched (Cisco)</text>
+<text x="50" y="172" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >› JavaScript y algoritmos</text>
+<text x="50" y="194" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >› Inglés, un poco cada día</text>
+<rect x="324" y="94" width="272" height="124" rx="12" fill="#0F1729" stroke="#14B8A6" stroke-opacity=".4"/>
+<text x="342" y="122" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#14B8A6" text-anchor="start" xml:space="preserve" >// construyendo</text>
+<text x="342" y="150" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >› SIA-U: módulo de eventos</text>
+<text x="342" y="172" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >› Migrar proyectos a</text>
+<text x="342" y="194" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >  Vercel · Render · Neon</text>
+<rect x="616" y="94" width="272" height="124" rx="12" fill="#0F1729" stroke="#38BDF8" stroke-opacity=".4"/>
+<text x="634" y="122" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="start" xml:space="preserve" >// siguiente</text>
+<text x="634" y="150" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >› Intro to Cybersecurity</text>
+<text x="634" y="172" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >› AZ-900 (Azure)</text>
+<text x="634" y="194" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >› Mi primer pipeline CI/CD</text>
 </svg>

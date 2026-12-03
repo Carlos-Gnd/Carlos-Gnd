@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img">
+<defs>
+  <pattern id="gridhero" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0 H0 V32" fill="none" stroke="#121A2B" stroke-width="1"/></pattern>
+  <clipPath id="cliphero"><rect width="1200" height="300" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#cliphero)">
+<rect width="1200" height="300" fill="#0B1120"/>
+<rect width="1200" height="300" fill="url(#gridhero)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="299" rx="14" fill="none" stroke="#14B8A6" stroke-opacity=".35"/>
+<text x="40" y="52" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="17" font-weight="700" fill="#F1F5F9"><tspan fill="#14B8A6">&lt;</tspan>Gnd-Code<tspan fill="#14B8A6">/&gt;</tspan></text>
+<text x="40" y="100" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#14B8A6" text-anchor="start" xml:space="preserve" >// open to internships</text>
+<text x="38" y="150" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#F1F5F9" text-anchor="start" xml:space="preserve" >Linux · Systems · Cloud</text>
+<text x="40" y="188" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#CBD5E1" text-anchor="start" xml:space="preserve" >Carlos Granados — Software engineering student. Curious by nature.</text>
+<text x="40" y="228" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" fill="#94A3B8" xml:space="preserve"><tspan fill="#14B8A6">$</tspan> writing code, breaking things, learning why<tspan fill="#14B8A6">_</tspan></text>
+<rect x="40" y="248" width="318" height="30" rx="15" fill="#0F2E35" stroke="#14B8A6" stroke-opacity=".5"/>
+<circle cx="60" cy="263" r="4.5" fill="#34D399"/>
+<text x="72" y="268" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" fill="#CBD5E1" xml:space="preserve">now learning → <tspan fill="#F1F5F9">Linux Unhatched</tspan></text>
+<polygon points="734,226 830,268 830,278 734,236" fill="#0A1324"/>
+<polygon points="830,268 926,226 926,236 830,278" fill="#1E293B"/>
+<polygon points="830,184 926,226 830,268 734,226" fill="#111A2E" stroke="#14B8A6" stroke-opacity=".55"/>
+<line x1="936" y1="226" x2="966" y2="226" stroke="#475569" stroke-width="1.5"/>
+<text x="976" y="224" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="16" font-weight="400" fill="#F1F5F9" text-anchor="start" xml:space="preserve" >linux</text>
+<text x="976" y="244" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="start" xml:space="preserve" >systemd · ssh · firewall</text>
+<polygon points="734,152 830,194 830,204 734,162" fill="#0A1324"/>
+<polygon points="830,194 926,152 926,162 830,204" fill="#1E293B"/>
+<polygon points="830,110 926,152 830,194 734,152" fill="#13213A" stroke="#14B8A6" stroke-opacity=".55"/>
+<line x1="936" y1="152" x2="966" y2="152" stroke="#475569" stroke-width="1.5"/>
+<text x="976" y="150" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="16" font-weight="400" fill="#F1F5F9" text-anchor="start" xml:space="preserve" >systems</text>
+<text x="976" y="170" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="start" xml:space="preserve" >nginx · docker · cloudflare</text>
+<polygon points="734,78 830,120 830,130 734,88" fill="#0A1324"/>
+<polygon points="830,120 926,78 926,88 830,130" fill="#1E293B"/>
+<polygon points="830,36 926,78 830,120 734,78" fill="#0F2E35" stroke="#14B8A6" stroke-opacity=".55"/>
+<line x1="936" y1="78" x2="966" y2="78" stroke="#475569" stroke-width="1.5"/>
+<text x="976" y="76" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="16" font-weight="400" fill="#F1F5F9" text-anchor="start" xml:space="preserve" >cloud</text>
+<text x="976" y="96" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="start" xml:space="preserve" >azure · aws · gcp</text>
+<text x="1172" y="282" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="end" xml:space="preserve" >San Miguel, El Salvador</text>
+</svg>
